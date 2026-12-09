@@ -1,0 +1,311 @@
+
+EVENT>Tuesday Evening Pairs    |SESSION>Tuesday Eve  |SECTION> A
+------------------------,------ ------------,-------- --------------------------
+DATE>December 8, 2026   |CLUB NO.>158048    | 12/08/2026 21:54
+---------------------,-- ------------------- -------------,---------------------
+DIR> Jeff/Mike       |RATING>Club Masterpoint (100%, 80%, 80% Open)|MOVEMENT>ONE WINNER
+------------,-------- ,-------------------------,--------- ---------------------
+AVE>   42.0 |TOP>   3 |MP LIMITS>None/3000/1500 |CLUB>Mercercrest
+------------ --------- ------------------------- -------------------------------
+PAIRS IN STRAT A=8/B=4/C=1                       ,---,-------------------------,------,---------,
+-------------------------------------------------|   |           Section       |      |Section  |
+No Name                   Name                   |Flt|Rnk-A|Rnk-B|Rnk-C| Score | Pct  |Awards   |
+------------------------------------------------- --- ----- ----- ----- ------- ------ --------- 
+ 1 Bogdan Vulcan          Corneliu Galer           A    .     .     .     42.50  50.60          
+
+ 2 Paul Schwaighart       Brad Rind                A   3/4    .     .     43.00  51.19  0.34(A) 
+
+ 3 David Taylor           Jeffrey Ford             A    1     .     .     55.00  65.48  0.80(A) 
+
+ 4 Nick Tipton            Muhunthan Sivapragasam   B    .     .     .     34.50  41.07          
+
+ 5 Hugh Hendrickson       Laura Miller             B   3/4    1     .     43.00  51.19  0.34(A) 
+
+ 6 Oyvind Tafjord         Sue Anderson             B    .     2     .     42.50  50.60  0.22(B) 
+
+ 7 Elaine Vona            James Hamilton           C    .     .     .     31.50  37.50          
+
+ 8 Mike Ring              Mike Christensen         A    2     .     .     44.00  52.38  0.56(A) 
+
+
+                                          Totals                         336.00       
+
+ RESULTS OF BOARD 1
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+        140    1.00   2.00 2-Schwaighart-Rind vs 4-Tipton-Sivapragasam
+        130    2.00   1.00 3-Taylor-Ford vs 7-Vona-Hamilton
+        430    0.00   3.00 5-Hendrickson-Miller vs 6-Tafjord-Anderson
+  100          3.00   0.00 8-Ring-Christensen vs 1-Vulcan-Galer
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 2
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+        450    0.00   3.00 2-Schwaighart-Rind vs 4-Tipton-Sivapragasam
+  150          3.00   0.00 3-Taylor-Ford vs 7-Vona-Hamilton
+   50          2.00   1.00 5-Hendrickson-Miller vs 6-Tafjord-Anderson
+        420    1.00   2.00 8-Ring-Christensen vs 1-Vulcan-Galer
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 3
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+        620    2.00   1.00 2-Schwaighart-Rind vs 4-Tipton-Sivapragasam
+  200          3.00   0.00 3-Taylor-Ford vs 7-Vona-Hamilton
+        650    1.00   2.00 5-Hendrickson-Miller vs 6-Tafjord-Anderson
+        660    0.00   3.00 8-Ring-Christensen vs 1-Vulcan-Galer
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 4
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+  140          0.50   2.50 2-Schwaighart-Rind vs 4-Tipton-Sivapragasam
+  170          2.00   1.00 3-Taylor-Ford vs 7-Vona-Hamilton
+  620          3.00   0.00 5-Hendrickson-Miller vs 6-Tafjord-Anderson
+  140          0.50   2.50 8-Ring-Christensen vs 1-Vulcan-Galer
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 5
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+  170          3.00   0.00 3-Taylor-Ford vs 5-Hendrickson-Miller
+   50          2.00   1.00 4-Tipton-Sivapragasam vs 1-Vulcan-Galer
+        110    0.50   2.50 6-Tafjord-Anderson vs 7-Vona-Hamilton
+        110    0.50   2.50 8-Ring-Christensen vs 2-Schwaighart-Rind
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 6
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+  100          2.00   1.00 3-Taylor-Ford vs 5-Hendrickson-Miller
+        300    0.00   3.00 4-Tipton-Sivapragasam vs 1-Vulcan-Galer
+  130          3.00   0.00 6-Tafjord-Anderson vs 7-Vona-Hamilton
+        140    1.00   2.00 8-Ring-Christensen vs 2-Schwaighart-Rind
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 7
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+  110          2.50   0.50 3-Taylor-Ford vs 5-Hendrickson-Miller
+        110    0.00   3.00 4-Tipton-Sivapragasam vs 1-Vulcan-Galer
+        100    1.00   2.00 6-Tafjord-Anderson vs 7-Vona-Hamilton
+  110          2.50   0.50 8-Ring-Christensen vs 2-Schwaighart-Rind
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 8
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+ 1010          2.50   0.50 3-Taylor-Ford vs 5-Hendrickson-Miller
+  480          0.00   3.00 4-Tipton-Sivapragasam vs 1-Vulcan-Galer
+ 1010          2.50   0.50 6-Tafjord-Anderson vs 7-Vona-Hamilton
+  510          1.00   2.00 8-Ring-Christensen vs 2-Schwaighart-Rind
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 9
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+        100    1.00   2.00 4-Tipton-Sivapragasam vs 6-Tafjord-Anderson
+        100    1.00   2.00 5-Hendrickson-Miller vs 2-Schwaighart-Rind
+        100    1.00   2.00 7-Vona-Hamilton vs 1-Vulcan-Galer
+  130          3.00   0.00 8-Ring-Christensen vs 3-Taylor-Ford
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 10
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+    PASS       0.50   2.50 4-Tipton-Sivapragasam vs 6-Tafjord-Anderson
+    PASS       0.50   2.50 5-Hendrickson-Miller vs 2-Schwaighart-Rind
+  100          2.00   1.00 7-Vona-Hamilton vs 1-Vulcan-Galer
+  200          3.00   0.00 8-Ring-Christensen vs 3-Taylor-Ford
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 11
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+   50          1.00   2.00 4-Tipton-Sivapragasam vs 6-Tafjord-Anderson
+  140          3.00   0.00 5-Hendrickson-Miller vs 2-Schwaighart-Rind
+        100    0.00   3.00 7-Vona-Hamilton vs 1-Vulcan-Galer
+  100          2.00   1.00 8-Ring-Christensen vs 3-Taylor-Ford
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 12
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+  630          2.00   1.00 4-Tipton-Sivapragasam vs 6-Tafjord-Anderson
+  630          2.00   1.00 5-Hendrickson-Miller vs 2-Schwaighart-Rind
+  130          0.00   3.00 7-Vona-Hamilton vs 1-Vulcan-Galer
+  630          2.00   1.00 8-Ring-Christensen vs 3-Taylor-Ford
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 13
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+  100          2.50   0.50 1-Vulcan-Galer vs 2-Schwaighart-Rind
+        130    1.00   2.00 5-Hendrickson-Miller vs 7-Vona-Hamilton
+        600    0.00   3.00 6-Tafjord-Anderson vs 3-Taylor-Ford
+  100          2.50   0.50 8-Ring-Christensen vs 4-Tipton-Sivapragasam
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 14
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+        430    1.00   2.00 1-Vulcan-Galer vs 2-Schwaighart-Rind
+        400    2.00   1.00 5-Hendrickson-Miller vs 7-Vona-Hamilton
+   50          3.00   0.00 6-Tafjord-Anderson vs 3-Taylor-Ford
+        460    0.00   3.00 8-Ring-Christensen vs 4-Tipton-Sivapragasam
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 15
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+  680          2.00   1.00 1-Vulcan-Galer vs 2-Schwaighart-Rind
+  680          2.00   1.00 5-Hendrickson-Miller vs 7-Vona-Hamilton
+  650          0.00   3.00 6-Tafjord-Anderson vs 3-Taylor-Ford
+  680          2.00   1.00 8-Ring-Christensen vs 4-Tipton-Sivapragasam
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 16
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+         50    0.00   3.00 1-Vulcan-Galer vs 2-Schwaighart-Rind
+  120          2.00   1.00 5-Hendrickson-Miller vs 7-Vona-Hamilton
+   90          1.00   2.00 6-Tafjord-Anderson vs 3-Taylor-Ford
+  130          3.00   0.00 8-Ring-Christensen vs 4-Tipton-Sivapragasam
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 17
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+        140    3.00   0.00 2-Schwaighart-Rind vs 3-Taylor-Ford
+        170    1.50   1.50 6-Tafjord-Anderson vs 1-Vulcan-Galer
+        420    0.00   3.00 7-Vona-Hamilton vs 4-Tipton-Sivapragasam
+        170    1.50   1.50 8-Ring-Christensen vs 5-Hendrickson-Miller
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 18
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+  600          0.50   2.50 2-Schwaighart-Rind vs 3-Taylor-Ford
+  630          2.50   0.50 6-Tafjord-Anderson vs 1-Vulcan-Galer
+  630          2.50   0.50 7-Vona-Hamilton vs 4-Tipton-Sivapragasam
+  600          0.50   2.50 8-Ring-Christensen vs 5-Hendrickson-Miller
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 19
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+  450          2.00   1.00 2-Schwaighart-Rind vs 3-Taylor-Ford
+  450          2.00   1.00 6-Tafjord-Anderson vs 1-Vulcan-Galer
+         50    0.00   3.00 7-Vona-Hamilton vs 4-Tipton-Sivapragasam
+  450          2.00   1.00 8-Ring-Christensen vs 5-Hendrickson-Miller
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 20
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+       1430    1.00   2.00 2-Schwaighart-Rind vs 3-Taylor-Ford
+       1430    1.00   2.00 6-Tafjord-Anderson vs 1-Vulcan-Galer
+        710    3.00   0.00 7-Vona-Hamilton vs 4-Tipton-Sivapragasam
+       1430    1.00   2.00 8-Ring-Christensen vs 5-Hendrickson-Miller
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 21
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+  140          2.00   1.00 1-Vulcan-Galer vs 5-Hendrickson-Miller
+  150          3.00   0.00 3-Taylor-Ford vs 4-Tipton-Sivapragasam
+   90          0.00   3.00 7-Vona-Hamilton vs 2-Schwaighart-Rind
+  120          1.00   2.00 8-Ring-Christensen vs 6-Tafjord-Anderson
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 22
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+        170    0.00   3.00 1-Vulcan-Galer vs 5-Hendrickson-Miller
+         90    2.50   0.50 3-Taylor-Ford vs 4-Tipton-Sivapragasam
+         90    2.50   0.50 7-Vona-Hamilton vs 2-Schwaighart-Rind
+        150    1.00   2.00 8-Ring-Christensen vs 6-Tafjord-Anderson
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 23
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+        100    0.50   2.50 1-Vulcan-Galer vs 5-Hendrickson-Miller
+  660          3.00   0.00 3-Taylor-Ford vs 4-Tipton-Sivapragasam
+  650          2.00   1.00 7-Vona-Hamilton vs 2-Schwaighart-Rind
+        100    0.50   2.50 8-Ring-Christensen vs 6-Tafjord-Anderson
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 24
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+        800    0.00   3.00 1-Vulcan-Galer vs 5-Hendrickson-Miller
+        400    2.00   1.00 3-Taylor-Ford vs 4-Tipton-Sivapragasam
+        430    1.00   2.00 7-Vona-Hamilton vs 2-Schwaighart-Rind
+   50          3.00   0.00 8-Ring-Christensen vs 6-Tafjord-Anderson
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 25
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+  450          1.50   1.50 1-Vulcan-Galer vs 3-Taylor-Ford
+  450          1.50   1.50 2-Schwaighart-Rind vs 6-Tafjord-Anderson
+  450          1.50   1.50 4-Tipton-Sivapragasam vs 5-Hendrickson-Miller
+  450          1.50   1.50 8-Ring-Christensen vs 7-Vona-Hamilton
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 26
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+  170          0.50   2.50 1-Vulcan-Galer vs 3-Taylor-Ford
+  620          2.50   0.50 2-Schwaighart-Rind vs 6-Tafjord-Anderson
+  620          2.50   0.50 4-Tipton-Sivapragasam vs 5-Hendrickson-Miller
+  170          0.50   2.50 8-Ring-Christensen vs 7-Vona-Hamilton
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 27
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+        200    0.00   3.00 1-Vulcan-Galer vs 3-Taylor-Ford
+        170    1.50   1.50 2-Schwaighart-Rind vs 6-Tafjord-Anderson
+        140    3.00   0.00 4-Tipton-Sivapragasam vs 5-Hendrickson-Miller
+        170    1.50   1.50 8-Ring-Christensen vs 7-Vona-Hamilton
+----------------------------------------------------------------------
+
+ RESULTS OF BOARD 28
+
+   SCORES      MATCHPOINTS   NAMES
+  N-S   E-W    N-S    E-W
+  650          1.00   2.00 1-Vulcan-Galer vs 3-Taylor-Ford
+  680          2.00   1.00 2-Schwaighart-Rind vs 6-Tafjord-Anderson
+        100    0.00   3.00 4-Tipton-Sivapragasam vs 5-Hendrickson-Miller
+ 1430          3.00   0.00 8-Ring-Christensen vs 7-Vona-Hamilton
+----------------------------------------------------------------------
